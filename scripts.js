@@ -149,6 +149,7 @@ document.addEventListener("DOMContentLoaded", function () {
   functionWebinar();
   functionOrdering();
   functionSticky();
+  console.log("SKY-23 pipeline working ✓");
 
   }
 });
